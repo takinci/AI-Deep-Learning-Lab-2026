@@ -37,22 +37,26 @@ By the end of this session, participants will be able to:
 |---|---|---|
 | Talk 1 · Prompt Engineering Fundamentals (Tugba Akinci D'Antonoli) | [Lecture1-Prompt-Engineering.ipynb](Lecture1-Prompt-Engineering.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RSNA/AI-Deep-Learning-Lab-2026/blob/main/05-Vibe-Coding-101/Lecture1-Prompt-Engineering.ipynb) |
 | Talk 2 · Vibe Coding 101 (Keno Bressem)
-| Hands-on · From Idea to Prototype (Walter Wiggins) | to be added | |
+| Hands-on · From Idea to Prototype (Walter Wiggins) | [RSNA_DLL_26_vibe_coding.ipynb](RSNA_DLL_26_vibe_coding.ipynb)<br>[Facilitator guide (PDF)](Facilitator%20Guide%20-%20Vibe%20Coding%20Demo.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RSNA/AI-Deep-Learning-Lab-2026/blob/main/05-Vibe-Coding-101/RSNA_DLL_26_vibe_coding.ipynb) |
 
-The notebook follows the talk step by step (how LLMs work, prompt-engineering techniques, building and testing a small tool, safeguards) and ends with a hands-on part for building your own tool.
+The Talk 1 notebook follows the talk step by step (how LLMs work, prompt-engineering techniques, building and testing a small tool, safeguards) and ends with a hands-on part for building your own tool.
 All example reports are synthetic. **Never enter patient data.**
 
-To keep your own changes, use **File → Save a copy in Drive** after opening the notebook in Colab.
+In the hands-on part, you audit a synthetic chest X-ray pneumothorax detector using the loop **Specify → Plan → Build → Check → Revise**: [Claude](https://claude.ai) writes the code and you run and check it in the Colab notebook. The prompts for each step are in the facilitator guide, which also reveals the answer, so avoid reading ahead.
+
+To keep your own changes, use **File → Save a copy in Drive** after opening a notebook in Colab.
 
 ## Before the Session
 
 1. Bring a laptop with a recent version of the [Chrome browser](https://www.google.com/chrome/).
 2. Make sure you can sign in to a Google account, which you need to run notebooks in [Google Colab](https://colab.research.google.com/).
 3. **Get a free Gemini API key** at [Google AI Studio](https://aistudio.google.com/apikey) (sign in → *Create API key*). This takes about 2 minutes and saves time in the session.
-4. Open the notebook in Colab, click the 🔑 **Secrets** icon in the left sidebar, add a secret named `GOOGLE_API_KEY` with your key as the value, and turn on *Notebook access*.
+4. Open the Talk 1 notebook in Colab, click the 🔑 **Secrets** icon in the left sidebar, add a secret named `GOOGLE_API_KEY` with your key as the value, and turn on *Notebook access*.
 5. Run the first two cells. If you see `Connection OK`, you are ready.
 
 No key, or no luck connecting? Set `PROVIDER = "offline"` in the first cell to follow along with example answers.
+
+For the hands-on part, also create a free account at [claude.ai](https://claude.ai). Its notebook needs no API key.
 
 <!--
 PRESENTERS: Replace the line above with links to your materials. For example:
